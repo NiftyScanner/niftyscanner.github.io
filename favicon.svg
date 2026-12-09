@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!--
+    Browser tab icon (link rel="icon" type="image/svg+xml"). Static file: literal colours, no CSS variables,
+    because a favicon cannot read the page's tokens. Values are copied from the tokens and must match them.
+    Drawing = mark/mark-small.svg. On a dark browser theme a 1 px edge (#33497D) outlines the tile.
+  -->
+  <style>.ln-fav-edge{stroke:none}@media (prefers-color-scheme:dark){.ln-fav-edge{stroke:#33497D}}</style>
+  <rect width="16" height="16" rx="4" fill="#14224A"/>
+  <rect class="ln-fav-edge" x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="none" stroke-width="1"/>
+  <path d="M6 8L13 11.5" fill="none" stroke="#F0BA5B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M3 10L6 8L13 4.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
