@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How NIFTY option expiry and settlement work, explained simply</title>
+<meta name="description" content="A plain guide to NIFTY and BANKNIFTY option expiry: which day contracts end, what happens on a holiday, and how cash settlement uses the official closing level.">
+<link rel="canonical" href="https://niftyscanner.github.io/nifty-expiry-settlement.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>How NIFTY option expiry and settlement work, explained simply</h1>
+
+<p>Every option has a last day. After that day it stops trading and turns into money, or into nothing. A lot of new traders know this in theory but still get surprised on the last afternoon. So here is the whole thing in a few short parts.</p>
+
+<h2>Which day do NIFTY options end?</h2>
+<p>On NSE, index options now end on a Tuesday. NIFTY gets a fresh contract every week, so there is an expiry almost every Tuesday of the year. BANKNIFTY works differently. It only has a monthly contract, which closes on the final Tuesday each month.</p>
+<p>NIFTY also has a "monthly" contract. It's just the weekly one that lands on that final Tuesday. Nothing else about it is special.</p>
+
+<h2>What if Tuesday is a holiday?</h2>
+<p>The market is shut on a trading holiday, so no contract can end that day. The exchange pulls the expiry one session earlier instead. Usually that is the Monday. If the Monday is closed too, it goes back again, to the Friday.</p>
+<p>This happens more often than people expect. In 2026, holidays such as Holi, Dussehra and Diwali pushed several Tuesday expiries to a Monday. So dont assume, check the date for the week you're trading.</p>
+
+<h2>How does settlement work?</h2>
+<p>NIFTY and BANKNIFTY options settle in cash. No shares move from one person to another. At the close on expiry day, each open contract gets a value, and that amount is credited or debited.</p>
+<p>The value comes from the official closing level of the index, not from the last price you saw on a chart. These two can differ by a few points, because the official close is worked out from the last part of the session rather than one final tick.</p>
+
+<h2>A small real example</h2>
+<p>On 10 July 2025 (a Thursday, the old expiry day back then) NIFTY showed 25,348.15 at 15:29. The official close that settled every contract was 25,355.25. Take the 25,350 put. Its last traded price was ₹3.60. But a put only has value if the index ends below its strike, and 25,355.25 is above 25,350. So that put paid ₹0.00. Someone who bought it in the last minute, hoping for a tiny drop, lost the whole premium.</p>
+<p>That gap between the chart and the official number is the bit most beginners miss.</p>
+
+<h2>What to take away</h2>
+<p>Know the exact expiry date for your contract, check if a holiday moved it, and judge the payoff using the official close. If you want to see each 2026 date and which ones moved, this <a href="https://niftyscanner.in/expiry-calendar/">NIFTY and BANKNIFTY expiry calendar</a> lists them with the reason for each change.</p>
+
+<h2>References</h2>
+<ul>
+  <li>NSE circular NSE/FAOP/68747 (expiry day of index derivatives)</li>
+  <li>NSE circular NSE/FAOP/73928, 28 April 2026, section 1.15 (contract expiry rules)</li>
+  <li>SEBI circular SEBI/HO/MRD/MRD-TPD-1/P/CIR/2025/76, 26 May 2025 (expiry days for equity derivatives)</li>
+  <li><a href="https://www.nseindia.com/resources/exchange-communication-holidays">NSE trading holidays list</a></li>
+  <li>NISM Series VIII: Equity Derivatives workbook (settlement of index options)</li>
+  <li>Example figures: the expiry settlement walk-through on niftyscanner.in (10 July 2025 data)</li>
+</ul>
+
+<p class="note">Educational only, not advice.</p>
+</main>
+</body>
+</html>
