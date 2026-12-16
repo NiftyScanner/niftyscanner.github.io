@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option breakeven explained: where a call or put stops losing</title>
+<meta name="description" content="How to find the breakeven of a bought NIFTY call or put: strike plus or minus the premium, and why charges push it a little further.">
+<link rel="canonical" href="https://niftyscanner.github.io/option-breakeven-explained.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>Option breakeven explained: where a call or put stops losing</h1>
+<p>When you buy an option you pay a price up front. That price is called the premium. The trade only starts to make money once the index has moved far enough to win that premium back. The point where you are exactly level is the breakeven.</p>
+
+<h2>The simple rule</h2>
+<p>For a bought call, the breakeven at expiry is the strike plus the premium. For a bought put, it is the strike minus the premium. That's all there is to the basic version.</p>
+<p>Why? A call pays the amount the index finishes above the strike. You already spent the premium, so the index has to finish that many points above the strike just to give it back. A put works the same way, only downwards.</p>
+
+<h2>A worked example</h2>
+<p>Say you buy one NIFTY 23,400 call for ₹120. In this example one lot is 65 units, so you pay 120 × 65 = ₹7,800.</p>
+<ul>
+  <li>Breakeven before charges: 23,400 + 120 = 23,520.</li>
+  <li>If NIFTY ends at 23,400 or lower, the call pays nothing and the whole ₹7,800 is gone.</li>
+  <li>If it ends at 23,600, the call pays 200 points × 65 = ₹13,000. Take away the ₹7,800 and you are ₹5,200 up, before charges.</li>
+</ul>
+
+<h2>Charges move the line a little</h2>
+<p>Real trades also pay brokerage, exchange fees, taxes and stamp duty. In the example above these come to about ₹66 for the round trip. Spread over 65 units that is roughly one extra point, so the true level sits near 23,521 instead of 23,520.</p>
+<p>One point sounds tiny. But if you trade many lots, or trade often, those points add up fast. The exact figure depends on your broker and the date, so its worth working it out for your own trade with an <a href="https://niftyscanner.in/tools/options-breakeven-calculator/">option breakeven calculator that includes charges</a>.</p>
+
+<h2>What to remember</h2>
+<p>Call: strike + premium. Put: strike − premium. Then add a small cushion for charges. If the index can't realistically travel that far before expiry, the trade is a long shot, no matter how cheap the premium looks.</p>
+
+<h2>References</h2>
+<ul>
+  <li>NISM, Equity Derivatives FAQs (how option payoffs and cash settlement work): <a href="https://www.nism.ac.in/wp-content/uploads/2021/02/Equity-Derivatives-FAQ-document-1.pdf">nism.ac.in</a></li>
+  <li>NSE, transaction charges for equity derivatives: <a href="https://www.nseindia.com/trade/platform-services-charges-nse">nseindia.com</a></li>
+  <li>The worked numbers (₹120 premium, 65 units, about ₹66 charges): the options breakeven calculator on niftyscanner.in, rates checked 29 November 2026</li>
+</ul>
+<p class="note">Educational only, not advice.</p>
+</main>
+</body>
+</html>
