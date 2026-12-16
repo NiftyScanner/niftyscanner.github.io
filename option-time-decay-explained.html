@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option time decay (theta) explained: why a bought option loses value each day</title>
+<meta name="description" content="What option time decay is, why it speeds up near expiry, and a simple worked example for a bought NIFTY option.">
+<link rel="canonical" href="https://niftyscanner.github.io/option-time-decay-explained.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>Option time decay (theta) explained: why a bought option loses value each day</h1>
+<p>An option has a deadline. Part of its price pays for the chance that the index moves before that deadline. Each day that passes, there is less time for that move. So that part of the price shrinks. This slow melt is called time decay. Traders measure it with a number called theta.</p>
+
+<h2>Two parts of a premium</h2>
+<p>An option premium has two parts. Intrinsic value is what the option would pay if it expired right now. Time value is everything above that. An at-the-money option has almost no intrinsic value, so nearly all of its price is time value. That is the part that decays.</p>
+<p>On expiry day, time value reaches zero. Only intrinsic value is left, and for an option that finishes out of the money that is nothing.</p>
+
+<h2>It is not the same amount every day</h2>
+<p>Decay is slow when expiry is far away and fast in the last few days. A common rule of thumb from option pricing models: for an at-the-money option, time value moves roughly with the square root of the days left.</p>
+<ul>
+  <li>Say an at-the-money option has ₹100 of time value with 16 days left.</li>
+  <li>With 4 days left, the square root rule gives about ₹100 × √(4/16) = ₹50, if nothing else changes.</li>
+  <li>So ₹50 melted over the first 12 days (about ₹4 a day), and the other ₹50 melts in the last 4 days (about ₹12 a day).</li>
+</ul>
+<p>Real prices also move with the index and with volatility, so treat these numbers as a picture, not a forecast.</p>
+
+<h2>What theta tells you</h2>
+<p>Theta is the rough rupee amount an option may lose in one day from time alone, with everything else held still. A theta of −6 means about ₹6 per unit per day. For a lot of 65 units, that is about ₹390 a day. If you buy an option, theta works against you. If you sell one, it works for you, but the seller takes on the risk of a big move.</p>
+<p>To see the daily cost for one expiry, and compare two expiries side by side, you can try an <a href="https://niftyscanner.in/tools/option-time-decay-calculator/">option time decay calculator</a>.</p>
+
+<h2>What to remember</h2>
+<p>Time value always ends at zero. It falls slowly at first and fast near expiry. A bought option needs the index to move far enough, and soon enough, to beat that daily melt.</p>
+
+<h2>References</h2>
+<ul>
+  <li>NISM, Equity Derivatives FAQs (option premium, intrinsic value and time value): <a href="https://www.nism.ac.in/wp-content/uploads/2021/02/Equity-Derivatives-FAQ-document-1.pdf">nism.ac.in</a></li>
+  <li>NSE, equity derivatives product information: <a href="https://www.nseindia.com/products-services/equity-derivatives">nseindia.com</a></li>
+  <li>The worked numbers are an illustration of the square root rule, not market prices.</li>
+</ul>
+<p class="note">Educational only, not advice.</p>
+</main>
+</body>
+</html>
