@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option moneyness explained: ITM, ATM and OTM in plain words</title>
+<meta name="description" content="What in the money, at the money and out of the money mean for a call and a put, with one NIFTY-style worked example.">
+<link rel="canonical" href="https://niftyscanner.github.io/option-moneyness-explained.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  .cta { border-left:4px solid #c9a227; background:#fff; padding:12px 16px; margin:20px 0; font-weight:bold; }
+  .video { position:relative; padding-top:56.25%; margin:20px 0; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:6px; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } .cta { background:#222; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>Option moneyness explained: ITM, ATM and OTM in plain words</h1>
+<p>Moneyness tells you where an option's strike sits compared with the price of the index or stock right now. It is just a label. It does not say if a trade is good or bad.</p>
+<p>There are three labels. In the money (ITM), at the money (ATM) and out of the money (OTM). A call and a put read them the opposite way, and that is where most people get mixed up.</p>
+<h2>The simple rule</h2>
+<ul>
+  <li>Call: ITM when the strike is below the current price. OTM when it is above.</li>
+  <li>Put: flip it. ITM when the strike sits higher than todays price, OTM when it sits lower.</li>
+  <li>ATM: the strike closest to the current price, for both.</li>
+</ul>
+<h2>A worked example</h2>
+<p>Say the index is at 24,000 and strikes come in steps of 50.</p>
+<ul>
+  <li>24,000 call and 24,000 put: both ATM.</li>
+  <li>23,800 call: ITM by 200 points. 23,800 put: OTM.</li>
+  <li>24,200 call: OTM. 24,200 put: ITM by 200 points.</li>
+</ul>
+<p>An ITM option has intrinsic value, the part you would get if it ended right now. For the 23,800 call that is 24,000 minus 23,800, so 200 points. Anything you pay above that is time value, and time value falls to zero by expiry.</p>
+<h2>Watch: ATM vs OTM in a short video</h2>
+<div class="video"><iframe src="https://www.youtube.com/embed/gQw7QxcbxX4" title="ATM vs OTM option: sasta liya, phir bhi loss?" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="note">More short lessons on <a href="https://www.youtube.com/@NiftyScannerIN">YouTube</a>.</p>
+<p class="cta"><a href="https://niftyscanner.in/glossary/moneyness/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=resource_page">Full details: moneyness in the NiftyScanner glossary &rarr;</a></p>
+<h2>Key points</h2>
+<ul>
+  <li>The same strike can be ITM for a call and OTM for a put at the same time.</li>
+  <li>OTM options cost less because they are only time value. That doesnt make them cheap in risk, they more often end at zero.</li>
+  <li>Moneyness changes every time the price moves. A strike can go from OTM to ITM in one day.</li>
+</ul>
+<h2>References</h2>
+<ul>
+  <li>The definitions follow the standard exchange meaning of intrinsic and time value of an option.</li>
+</ul>
+<p class="note">Educational only, not advice.</p>
+</main>
+</body>
+</html>
