@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAGR vs XIRR: which yearly return fits your money?</title>
+<meta name="description" content="CAGR is for money put in once. XIRR is for money put in on many dates. One small example shows why ₹4,320 of profit can be 9% or 14.67% a year.">
+<link rel="canonical" href="https://niftyscanner.github.io/cagr-vs-xirr-explained.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  .cta { border-left:4px solid #c9a227; background:#fff; padding:12px 16px; margin:20px 0; font-weight:bold; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid #bbb; }
+  code { font-size:0.95em; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } .cta { background:#222; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>CAGR vs XIRR: which yearly return fits your money?</h1>
+<p>Both numbers answer one question: how fast did my money grow in a year? The choice depends on how the money went in. Put in once, use CAGR. Put in or taken out on several dates, use XIRR.</p>
+<h2>Same profit, two different answers</h2>
+<p>Asha and Ravi are made-up savers. Each puts in ₹48,000 in total. On 1 April 2026 each has ₹52,320, so both gained ₹4,320.</p>
+<table>
+  <tr><th></th><th>Asha</th><th>Ravi</th></tr>
+  <tr><td>How the money went in</td><td>₹48,000 on 1 April 2025</td><td>₹12,000 each on 1 April, 1 July and 1 October 2025, and 1 January 2026</td></tr>
+  <tr><td>Average time invested</td><td>12 months</td><td>About 7.5 months</td></tr>
+  <tr><td>Yearly return</td><td>9% (CAGR)</td><td>14.67% (XIRR)</td></tr>
+</table>
+<p>Ravi is not richer than Asha. His last ₹12,000 worked for only three months, yet he made the same profit. So his money grew at a faster yearly speed. XIRR sees the dates. If you just divide ₹4,320 by ₹48,000, you get 9% for both and miss that.</p>
+<h2>What CAGR does</h2>
+<p>CAGR means compound annual growth rate. It is the one steady rate that takes the first amount to the last amount.</p>
+<p><code>CAGR = (end value ÷ start value)^(1 ÷ years) − 1</code></p>
+<p>Real returns are rarely steady. Say ₹20,000 rises 40% in the first year, to ₹28,000. Next year it falls 25%, to ₹21,000. The simple average of +40 and −25 is 7.5%. But you made only ₹1,000 in two years, and the CAGR is about 2.47%. CAGR gives the honest speed, but it hides the bumpy ride.</p>
+<h2>What XIRR does</h2>
+<p>XIRR gives every payment its own clock. Then it looks for one yearly rate that fits all of them together. There is no short formula to solve by hand, so a spreadsheet tries rates until one fits.</p>
+<p>To check Ravi's number in Excel:</p>
+<ul>
+  <li>Type the amounts in A2 to A6: −12000 four times, then 52320. Money going in has a minus sign.</li>
+  <li>Type the matching dates in B2 to B6. The last one is 1 April 2026.</li>
+  <li>Enter <code>=XIRR(A2:A6,B2:B6)</code> and show it as a percentage.</li>
+</ul>
+<p class="cta"><a href="https://niftyscanner.in/tools/cagr-calculator/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=resource_page">Skip the spreadsheet: put your own amounts and dates in this free CAGR and XIRR calculator &rarr;</a></p>
+<h2>Three easy mistakes</h2>
+<ul>
+  <li><strong>Using CAGR on a SIP.</strong> It treats every instalment as if it went in on day one. When there is a gain, the result looks lower than it should.</li>
+  <li><strong>Trusting a yearly rate from a few weeks.</strong> A 4% gain in one month becomes about 60% a year if it repeats for 12 months. Nothing says it will repeat.</li>
+  <li><strong>Reading either one as a promise.</strong> Both look back at what already happened. The examples here also leave out tax and costs.</li>
+</ul>
+<h2>References</h2>
+<ul>
+  <li><a href="https://support.microsoft.com/en-us/excel/functions/xirr-function">Microsoft: XIRR function</a>, for the minus sign, the 365-day year and the way it searches for the rate.</li>
+  <li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/1489580582241.pdf">SEBI circular, 15 March 2017 (PDF)</a>. In 2017 it asked mutual fund ads that show past performance to give the CAGR, along with what ₹10,000 would have become. Rules can change, so check SEBI's website for the current ones.</li>
+</ul>
+<p class="note">Educational only, not advice.</p>
+</main>
+</body>
+</html>
