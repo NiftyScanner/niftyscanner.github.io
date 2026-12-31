@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OI meaning: what open interest counts, with a small example</title>
+<meta name="description" content="OI is short for open interest: how many futures or option contracts nobody has closed yet. Follow five made-up traders and see when the number moves.">
+<link rel="canonical" href="https://niftyscanner.github.io/open-interest-explained.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height:1.65; color:#222; background:#fdfcf8; margin:0; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { font-size:1.7rem; line-height:1.25; }
+  h2 { font-size:1.2rem; margin-top:1.8em; }
+  a { color:#1a4f8b; }
+  .note { font-size:0.95rem; color:#555; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid #bbb; }
+  @media (prefers-color-scheme: dark) { body { background:#18181b; color:#e6e6e6; } a { color:#8fb8ef; } .note { color:#aaa; } }
+</style>
+</head>
+<body>
+<main>
+<p class="note"><a href="./">Home</a></p>
+<h1>OI meaning: what open interest counts, with a small example</h1>
+<p>OI is short for open interest. It tells you how many futures or option contracts are still running at this moment, because nobody has closed them yet. You see it as a column in the option chain, next to the volume.</p>
+<p>The easiest way to understand it is to follow a few trades. All five people here are made up, and they trade the same NIFTY call.</p>
+<h2>Four trades, and what happens to the OI</h2>
+<table>
+  <tr><th>Time</th><th>What happens</th><th>Volume so far</th><th>OI</th></tr>
+  <tr><td>10:00</td><td>Asha buys 1 from Bilal. Both are new.</td><td>1</td><td>1</td></tr>
+  <tr><td>10:20</td><td>Chitra buys 2 from Dev. Both are new.</td><td>3</td><td>3</td></tr>
+  <tr><td>10:45</td><td>Asha sells her 1 to Esha, who is new.</td><td>4</td><td>3</td></tr>
+  <tr><td>11:30</td><td>Chitra sells 1 to Bilal, who wants to get out too.</td><td>5</td><td>2</td></tr>
+</table>
+<p>Look at 10:45. A trade took place, yet the OI stood still. Asha walked away and Esha took her seat, so the contract lives on with a new owner. At 11:30 two people left together, and one contract was gone.</p>
+<p>At the end Chitra and Esha hold 1 each, and Dev has sold 2. That's 2 contracts, not 4. The two sides belong to the same contract, so you dont add them up.</p>
+<h2>Volume starts from zero every morning, OI does not</h2>
+<p>Volume is like the number of people who walked through a shop door today. OI is like the number of people inside right now. The first number can only grow during the day. The second one goes up and down, and tomorrow starts where today ended.</p>
+<h2>OI up and price down, what does it mean?</h2>
+<p>People have names for the four mixes:</p>
+<table>
+  <tr><th>Price</th><th>OI</th><th>Usual name</th></tr>
+  <tr><td>Up</td><td>Up</td><td>Long build-up</td></tr>
+  <tr><td>Down</td><td>Up</td><td>Short build-up</td></tr>
+  <tr><td>Up</td><td>Down</td><td>Short covering</td></tr>
+  <tr><td>Down</td><td>Down</td><td>Long unwinding</td></tr>
+</table>
+<p>The names sound very sure of themselves. But when OI goes up, somebody bought and somebody sold, one for one. The table is a guess about who was in more of a hurry. It can't tell you what the price does next.</p>
+<h2>A slip many beginners make</h2>
+<p>They see a big OI at one strike and think all those people expect the price to go there. Half of that contract is a seller, who may hope for the opposite. And some of them only hold it to protect something else they own.</p>
+<p>Also check the unit. Some screens count contracts and some count units. One NIFTY lot is 65 units, so the 2 contracts above can show up as 130.</p>
+<h2>Try it</h2>
+<p>Draw four boxes on paper and make up a trade for each. Before you write the OI, ask one question: is this person coming in or going out? If you want the short version again, with the related words, it is on this <a href="https://niftyscanner.in/glossary/open-interest/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=open_interest">open interest page</a>.</p>
+<h2>Reference</h2>
+<ul>
+  <li><a href="https://www.nseindia.com/option-chain">NSE option chain</a>, where the OI column can be seen for every strike.</li>
+</ul>
+<p class="note">Lot size checked in December 2026. Made by the team behind NiftyScanner. Educational only, not advice.</p>
+</main>
+</body>
+</html>
